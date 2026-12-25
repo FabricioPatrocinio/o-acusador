@@ -6,7 +6,7 @@
 
 É um estudo em andamento, feito com IA. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 59 versículos no original e a tradução literal.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 63 versículos no original e a tradução literal.
 
 ## A conversa, bloco por bloco
 
@@ -68,13 +68,13 @@ As falas da pessoa foram resumidas.
 
 <sub>Deuteronômio 34:5, Deuteronômio 34:6, Judas 9, Apocalipse 12:7, Apocalipse 12:8</sub>
 
-### Onde fica o trono?
+### Quem quis o trono?
 
-🔴 **Pessoa:** O trono de Satanás fica em Pérgamo. É o trono de Zeus. Ele quis se fazer de Deus.
+🔴 **Pessoa:** O trono de Satanás fica em Pérgamo. É o trono de Zeus. O maligno quis se assemelhar a Deus e se sentar no templo, que é o nosso corpo. Apocalipse conta essa história.
 
-🔵 **IA:** Pérgamo tinha mesmo um grande altar ligado a Zeus. O texto não diz qual é o trono; também se fala no culto ao imperador e no templo de Asclépio.
+🔵 **IA:** Pérgamo tinha mesmo um grande altar ligado a Zeus. O texto não diz qual é o trono; também se fala no culto ao imperador e no templo de Asclépio. Querer ser como o Altíssimo está em Isaías 14, dito ao rei da Babilônia (14:4) e aplicado ao diabo mais tarde. Paulo chama o corpo de templo em 1 Coríntios 6:19, mas em 2 Tessalonicenses ele não explica que templo é.
 
-<sub>Apocalipse 2:12, Apocalipse 2:13</sub>
+<sub>Apocalipse 2:12, Apocalipse 2:13, 2 Tessalonicenses 2:4, Isaías 14:13, Isaías 14:14, Apocalipse 13:4</sub>
 
 ### O que diziam os profetas?
 
