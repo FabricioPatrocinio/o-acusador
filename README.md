@@ -110,6 +110,31 @@ As falas da pessoa foram resumidas.
 
 🔵 **IA:** O problema moral é real e ficou de pé. Já "Moisés é o diabo" não fecha pelos textos: nenhum versículo diz isso, nem que o diabo escreveu a Torá.
 
+## Quem escreveu cada livro
+
+| Livro | Tradição | Estudiosos |
+|---|---|---|
+| Êxodo | Moisés | vários autores, ao longo de séculos |
+| Números | Moisés | vários autores, ao longo de séculos |
+| Deuteronômio | Moisés | vários autores, ao longo de séculos |
+| 2 Samuel | Samuel, Natã e Gade | autores anônimos |
+| 1 Crônicas | Esdras | autor anônimo, o “Cronista” |
+| Isaías | Isaías | Isaías e autores posteriores |
+| Jeremias | Jeremias, com o escriba Baruque | Jeremias, com edição posterior |
+| Oseias | Oseias | Oseias, com edição posterior |
+| Miqueias | Miqueias | Miqueias, com edição posterior |
+| Mateus | Mateus, o apóstolo | autor anônimo |
+| Lucas | Lucas, companheiro de Paulo | autor anônimo, o mesmo de Atos |
+| Atos | Lucas, companheiro de Paulo | autor anônimo, o mesmo de Lucas |
+| João | João, o apóstolo | autor anônimo, do círculo de João |
+| 1 Coríntios | Paulo | Paulo, com amplo acordo |
+| 2 Coríntios | Paulo | Paulo, com amplo acordo |
+| Gálatas | Paulo | Paulo, com amplo acordo |
+| 2 Tessalonicenses | Paulo | divididos entre Paulo e um seguidor |
+| Hebreus | Paulo, com dúvida desde cedo | autor desconhecido |
+| Judas | Judas, irmão de Tiago | divididos |
+| Apocalipse | João, o apóstolo | um João que não se sabe quem é |
+
 ## Transparência
 
 - A busca, a tradução e a página são do Claude, que pode errar. Não houve revisão de especialista.
