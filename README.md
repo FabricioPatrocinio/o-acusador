@@ -151,7 +151,7 @@
 
 ## Sempre de graça
 
-Quem quiser usar, usa: pode copiar, mudar e compartilhar, sem pedir e sem dar crédito. Só os textos em grego e hebraico seguem a licença de cada fonte:
+Quem quiser usar, usa: pode copiar, mudar e compartilhar, sem pedir e sem dar crédito. Só não pode vender. Os textos em grego e hebraico seguem a licença de cada fonte:
 
 - Grego: [SBLGNT, edição MorphGNT](https://github.com/morphgnt/sblgnt)
 - Hebraico: [Códice de Leningrado, Open Scriptures](https://github.com/openscriptures/morphhb)
