@@ -2,6 +2,8 @@
 
 Trechos bíblicos em grego e hebraico, com tradução literal em português, organizados em árvore em torno de uma pergunta: **Moisés é o diabo?**
 
+Este é um estudo em andamento, feito com IA: as ideias e as perguntas são de uma pessoa; a busca dos trechos, a tradução e a página são do Claude, que pode errar.
+
 É uma tese em estudo, não um fato. Nenhum versículo afirma isso diretamente. A seção "Transparência", no fim da página, explica os limites.
 
 Para ler, abra o `index.html` no navegador.
