@@ -6,7 +6,7 @@
 
 É um estudo em andamento, feito com IA. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 63 versículos no original e a tradução literal.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 66 versículos no original e a tradução literal.
 
 ## A conversa, bloco por bloco
 
@@ -83,6 +83,14 @@ As falas da pessoa foram resumidas.
 🔵 **IA:** Há dos dois lados. Jeremias fala da pena mentirosa dos escribas e diz que YHWH não ordenou sacrifícios na saída do Egito. Mas também põe Moisés como intercessor ao lado de Samuel, e Isaías o lembra com respeito.
 
 <sub>Jeremias 8:8, Jeremias 7:22, Jeremias 15:1, Isaías 63:11, Isaías 63:12</sub>
+
+### Sacrifício ou misericórdia?
+
+🔴 **Pessoa:** O Pai sempre intervinha por misericórdia. Sempre era misericórdia, e esse é o nosso sacrifício.
+
+🔵 **IA:** Os textos dão apoio direto. A palavra em Oseias é chésed, misericórdia ou amor leal, e o Messias cita esse versículo duas vezes, em Mateus 9:13 e 12:7. Um cuidado: Oseias e Miqueias atribuem essa fala ao mesmo YHWH da Torá, não a outro.
+
+<sub>Oseias 6:6, Miqueias 6:8, Mateus 9:13</sub>
 
 ### Quem incitou Davi?
 
