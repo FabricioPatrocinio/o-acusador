@@ -145,13 +145,13 @@
 
 ## Transparência
 
-- As ideias são de uma pessoa. A busca dos trechos, a tradução, a edição dos textos e a página são do Claude, que pode errar. Não houve revisão de especialista.
+- A busca dos trechos, a tradução, a edição dos textos e a página são do Claude, que pode errar. Não houve revisão de especialista.
 - Os trechos foram escolhidos por causa da tese. Os grifos são da página.
 - O estudo discute textos e personagens, não os povos nem as religiões que os seguem.
 
 ## Sempre de graça
 
-Pode ler, copiar e compartilhar, com crédito e sem vender: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.pt-br). Os textos originais seguem a licença de cada fonte:
+Quem quiser usar, usa: pode copiar, mudar e compartilhar, sem pedir e sem dar crédito. Só os textos em grego e hebraico seguem a licença de cada fonte:
 
 - Grego: [SBLGNT, edição MorphGNT](https://github.com/morphgnt/sblgnt)
 - Hebraico: [Códice de Leningrado, Open Scriptures](https://github.com/openscriptures/morphhb)
