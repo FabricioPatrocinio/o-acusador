@@ -6,7 +6,7 @@
 
 É um estudo em andamento, feito com IA. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 66 versículos no original e a tradução literal.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 70 versículos no original e a tradução literal.
 
 ## As perguntas
 
@@ -68,11 +68,19 @@
 
 ### Quem quis o trono?
 
-**Um jeito de ver:** O trono de Satanás fica em Pérgamo, e pode ser o de Zeus. O maligno quis se assemelhar a Deus e se sentar no templo, que seria o nosso corpo. Apocalipse parece contar essa história.
+**Um jeito de ver:** O trono de Satanás fica em Pérgamo, e pode ser o de Zeus. O maligno quis se assemelhar ao Pai e se sentar no templo, que seria o nosso corpo. Apocalipse parece contar essa história.
 
 **Olhando o texto:** Pérgamo tinha mesmo um grande altar ligado a Zeus. O texto não diz qual é o trono; também se fala no culto ao imperador e no templo de Asclépio. Querer ser como o Altíssimo está em Isaías 14, dito ao rei da Babilônia (14:4) e aplicado ao diabo mais tarde. Paulo chama o corpo de templo em 1 Coríntios 6:19, mas em 2 Tessalonicenses ele não explica que templo é.
 
 <sub>Apocalipse 2:12, Apocalipse 2:13, 2 Tessalonicenses 2:4, Isaías 14:13, Isaías 14:14, Apocalipse 13:4</sub>
+
+### Uma cópia do céu?
+
+**Um jeito de ver:** O maligno já esteve no céu e foi lançado à terra. Se queria copiar o Pai, talvez tenha usado como referência o que viu lá. E o tempo dele é curto: aqueles dias serão abreviados.
+
+**Olhando o texto:** A ideia de cópia existe: Hebreus chama a tenda de Moisés de cópia e sombra das coisas celestiais. Mas, nos dois textos, quem mostra o modelo e manda fazer é o próprio Theós, não o adversário. O “pouco tempo” dele está em Apocalipse 12:12, e em Mateus os dias são abreviados para salvar os escolhidos.
+
+<sub>Êxodo 25:40, Hebreus 8:5, Mateus 24:22</sub>
 
 ### O que diziam os profetas?
 
@@ -92,15 +100,17 @@
 
 ### Quem incitou Davi?
 
-**Olhando o texto:** Este é o caso mais claro de troca de nomes: o mesmo censo, o mesmo verbo, e quem incita é YHWH num livro e satan no outro. Uma leitura comum é que o livro mais tardio reinterpreta o primeiro.
+**Olhando o texto:** A mesma história aparece em dois livros. Davi manda contar o povo, e isso é tratado como erro. Em 2 Samuel, quem o incita é YHWH. Em 1 Crônicas, é satan, que quer dizer adversário. Crônicas foi escrito depois, e uma leitura comum é que o autor achou estranho YHWH incitar ao erro e trocou o nome. O texto não explica a troca. A pergunta fica: quem incitou, afinal?
 
 <sub>2 Samuel 24:1, 1 Crônicas 21:1</sub>
 
 ### O que o Messias diz de Moisés?
 
-**Olhando o texto:** Estes são os que mais pesam contra a tese. Logo depois de falar do acusador, o Messias diz que Moisés escreveu a respeito dele. Se a Torá fosse obra do adversário, isso precisaria de explicação.
+**Um jeito de ver:** O Messias era humilde, não vivia de atacar ninguém. Talvez falasse de forma velada, para não ser pego. Quando diz que Moisés escreveu a respeito dele, podia estar dizendo que o próprio acusador escreveu.
 
-<sub>João 5:46, João 5:47, Apocalipse 15:3, Mateus 5:17, Lucas 24:44, Lucas 9:30, Lucas 9:31, Atos 7:38</sub>
+**Olhando o texto:** Ele falava mesmo em parábolas, para quem tivesse ouvidos (Mateus 13:13). Mas aqui a frase completa pesa contra: “se vocês cressem em Moisés, creriam em mim”. Ele cobra que não creram em Moisés, não que creram demais. E em Lucas 9 Moisés aparece em glória ao lado dele.
+
+<sub>João 5:46, João 5:47, Apocalipse 15:3, Mateus 5:17, Lucas 24:44, Lucas 9:30, Lucas 9:31, Atos 7:38, Mateus 13:13</sub>
 
 ### O que ficou
 
