@@ -6,7 +6,7 @@
 
 É um estudo em andamento, feito e revisado por [Fabrício Patrocínio](https://github.com/FabricioPatrocinio), com IA: [Claude Opus 5.6](https://claude.ai), da Anthropic. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 103 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 111 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
 
 ## As perguntas
 
@@ -157,6 +157,14 @@ Outra conta circula na internet: “IESVS CRISTI FILIVS DEI”, em algarismos ro
 **Olhando o texto:** O pedido está lá, com a ordem “primeiro para mim”. Mas ele promete que a farinha não vai acabar, e o texto diz que não acabou. João 3:13 bate de frente com a subida de Elias; uma leitura comum é que João fala de subir para revelar o que há no céu. O Messias repreende os discípulos que querem fogo do céu, como Elias fez em 2 Reis 1. Só que Elias também aparece em glória ao lado dele, em Lucas 9:30.
 
 <sub>1 Reis 17:12, 1 Reis 17:13, 1 Reis 17:16, 2 Reis 2:11, João 3:13, Lucas 9:54, Lucas 9:55</sub>
+
+### E João Batista?
+
+**Questionamento:** O Messias diz que ninguém nascido de mulher foi maior que João Batista. E ele não matou ninguém, não fez show e mandava repartir. Compararam João a Elias, mas Elias matava gente. João fazia mesmo o que Elias fazia?
+
+**Olhando o texto:** Não fazia. Nenhum texto conta João matando alguém ou chamando fogo do céu, e João 10:41 diz que ele não fez nenhum sinal. Elias degolou os profetas de Baal e fez descer fogo sobre os soldados. A diferença entre os dois está no texto. Mas quem liga João a Elias é o próprio Messias, em Mateus 11:14, como algo bom. Perguntado se era Elias, João responde: “Não sou”. Lucas 1:17 é a chave mais usada para juntar as duas falas: João vem “no espírito e poder de Elias”, sem ser ele. Que Elias fosse um falso profeta, nenhum versículo diz.
+
+<sub>Mateus 11:11, Lucas 3:11, João 10:41, 1 Reis 18:40, 2 Reis 1:10, João 1:21, Mateus 11:14, Lucas 1:17</sub>
 
 ### O que o Messias diz de Moisés?
 
