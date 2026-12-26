@@ -1,0 +1,112 @@
+/* Fontes guardadas no projeto: a página não depende de nenhum site de fora. */
+@font-face{font-family:"Alegreya";font-weight:400;font-display:swap;src:url(fontes/alegreya-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya";font-weight:700;font-display:swap;src:url(fontes/alegreya-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:400;font-display:swap;src:url(fontes/alegreya-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:500;font-display:swap;src:url(fontes/alegreya-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Alegreya Sans";font-weight:800;font-display:swap;src:url(fontes/alegreya-sans-latin-800-normal.woff2) format("woff2")}
+
+/* Cores: grafite para os questionamentos, verde para a análise do texto. */
+:root{
+  color-scheme:light dark;
+  --fundo:light-dark(#fbfcfa,#222422);
+  --tinta:light-dark(#232622,#eceee9);
+  --suave:light-dark(#5b6158,#a9b0a4);
+  --linha:light-dark(#dce1d7,#3d413b);
+  --grafite:#353835;
+  --verde:light-dark(#a3c085,#96b578);
+  --verde-texto:light-dark(#4b6a2c,#a9c98a);
+  --grifo:light-dark(#d9e9c7,#45602e);
+  --sans:"Alegreya Sans",system-ui,sans-serif;
+  --serif:"Alegreya",Georgia,serif;
+}
+
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--fundo);color:var(--tinta);font:18px/1.5 var(--sans);overflow-x:clip}
+p,ul,h1,h2,h3{margin:0}
+h1,h2,h3{text-wrap:balance}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--verde);outline-offset:3px;border-radius:3px}
+
+/* Abertura */
+.abertura{background:var(--grafite);color:#f2f4ef}
+.abertura>div{max-width:1200px;margin:auto;padding:0 max(5vw,20px);display:grid;grid-template-columns:1fr 330px;gap:32px 64px;align-items:end}
+.abertura .texto{padding-block:72px 64px}
+h1{font-size:clamp(46px,8vw,92px);line-height:.98;font-weight:800;letter-spacing:-.015em}
+.ia{margin-top:28px;max-width:56ch;font-size:19px;color:#d5dacf}
+.ia a{color:#fff;font-weight:500}
+.sides{margin-top:36px;display:grid;grid-template-columns:1fr 1fr;gap:32px;max-width:640px}
+.sides b{display:block;font-size:21px;font-weight:800}
+.sides>div+div b{color:#a9c98a}
+.porta{display:block;width:100%}
+
+/* Árvore das perguntas ao lado, estudo no meio */
+.corpo{max-width:1200px;margin:auto;padding:0 max(5vw,20px);display:grid;grid-template-columns:250px minmax(0,1fr);gap:64px}
+nav{position:sticky;top:0;align-self:start;max-height:100vh;overflow-y:auto;padding-block:40px}
+nav>b{font-size:21px;font-weight:800}
+nav p{display:none}
+.tree{list-style:none;padding:0;margin-top:14px}
+.tree li{position:relative;border-left:2px solid var(--linha);padding-left:20px}
+.tree li::before{content:"";position:absolute;left:0;top:50%;width:12px;border-top:2px solid var(--linha)}
+.tree a{display:block;padding:6px 0;font-size:17px;line-height:1.25;color:var(--suave);text-decoration:none}
+.tree a:hover{color:var(--tinta);text-decoration:underline}
+.tree a[aria-current]{color:var(--tinta);font-weight:800}
+.tree li:has(a[aria-current])::before{border-color:var(--verde-texto);width:14px;border-top-width:4px;margin-top:-1px}
+
+/* Cada pergunta */
+section{padding-block:56px 24px}
+h2{font-size:clamp(32px,4.6vw,46px);line-height:1.08;font-weight:800;letter-spacing:-.01em;margin-bottom:22px}
+.talk{display:grid;grid-template-columns:1fr 1fr;border-radius:12px;overflow:hidden}
+.talk.solo{grid-template-columns:1fr}
+.talk>div{padding:26px 28px 30px}
+.talk b{display:block;font-size:18px;font-weight:800;margin-bottom:8px}
+.p{background:var(--grafite);color:#f2f4ef}
+.p p{font-size:21px;line-height:1.42}
+.a{background:var(--verde);color:#1d2219}
+.solo p{max-width:66ch}
+
+/* Versículos */
+.v{margin-top:8px}
+article{display:grid;grid-template-columns:168px minmax(0,1fr);gap:6px 28px;padding-block:24px;border-bottom:1px solid var(--linha)}
+article:last-child{border:0}
+h3{font-size:19px;line-height:1.25;font-weight:800;padding-top:3px}
+h3 span{display:block;font-size:15px;font-weight:400;color:var(--suave)}
+h3 small{display:block;margin-top:2px;font-size:16px;font-weight:400;color:var(--suave)}
+.pen{width:13px;height:13px;margin-right:2px;vertical-align:-1px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.t{font:21px/1.5 var(--serif);max-width:60ch}
+mark{background:var(--grifo);color:inherit;padding:0 3px;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.s{margin-top:10px;font-size:16px;line-height:1.4;color:var(--suave);max-width:72ch}
+.volta{display:none}
+
+/* Rodapé */
+footer{background:var(--grafite);color:#e6e9e2;margin-top:64px}
+footer>div{max-width:1200px;margin:auto;padding:52px max(5vw,20px) 60px;display:grid;grid-template-columns:1.3fr 1fr;gap:20px 64px}
+footer h2{grid-column:1/-1;margin:0;font-size:36px}
+footer ul{padding-left:20px}
+footer li{margin-bottom:10px}
+footer li::marker{color:#a9c98a}
+footer p+p{margin-top:14px}
+
+@media(max-width:960px){
+  .corpo{display:block}
+  nav{position:static;max-height:none;padding-block:44px 8px}
+  nav>b{font-size:28px}
+  nav p{display:block;margin-top:4px;max-width:60ch;color:var(--suave)}
+  .tree{columns:2;column-gap:32px}
+  .tree li{break-inside:avoid}
+  .tree a,.tree a[aria-current]{padding-block:10px;font-size:18px;color:var(--tinta);font-weight:500}
+  .volta{display:inline-block;margin-top:8px;padding-block:10px;color:var(--verde-texto);font-weight:500}
+}
+@media(max-width:700px){
+  .abertura>div{grid-template-columns:1fr;gap:0}
+  .abertura .texto{padding-block:48px 36px}
+  .sides{gap:20px}
+  .porta{width:min(260px,70%);margin:auto}
+  .tree{columns:1}
+  .talk,footer>div{grid-template-columns:1fr}
+  .talk>div{padding:22px 22px 26px}
+  article{grid-template-columns:1fr}
+  h3 small,h3 span{display:inline;margin-left:6px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{nav,.porta,.volta{display:none}.corpo{display:block}article,.talk{break-inside:avoid}}

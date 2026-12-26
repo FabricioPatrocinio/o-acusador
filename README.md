@@ -170,6 +170,15 @@
 | Judas | Judas, irmão de Tiago | divididos |
 | Apocalipse | João, o apóstolo | um João que não se sabe quem é |
 
+## Para hospedar em outro lugar
+
+Copie a pasta inteira para qualquer hospedagem de site. Não precisa instalar nem montar nada, e a página não depende de nenhum site de fora para aparecer.
+
+- `index.html`: os textos e os versículos
+- `estilo.css`: cores, letras e organização da página
+- `icone.svg`: o ícone da aba
+- `fontes/`: as letras (Alegreya, com licença livre)
+
 ## Transparência
 
 - A busca dos trechos, a tradução, a edição dos textos e a página são do Claude Opus 5.6, que pode errar. As ideias e a revisão são do Fabrício. Não houve revisão de especialista.
