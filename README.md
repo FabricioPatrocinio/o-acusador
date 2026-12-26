@@ -4,7 +4,7 @@
 
 > Organizado para quem um dia quiser ler. Ninguém aqui é dono da verdade.
 
-É um estudo em andamento, feito e revisado por [Fabrício](https://github.com/FabricioPatrocinio), com IA: Claude Opus 5.6, da Anthropic. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
+É um estudo em andamento, feito e revisado por [Fabrício](https://github.com/FabricioPatrocinio), com IA: [Claude Opus 5.6](https://claude.ai), da Anthropic. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
 **[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 86 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
 
