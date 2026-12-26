@@ -1,12 +1,12 @@
 # O acusador
 
-**Moisés é o diabo?** Ideias que parecem fazer sentido, lado a lado com o que o grego e o hebraico dizem.
+**Moisés é o diabo?** Ideias que parecem fazer sentido, lado a lado com o que os textos antigos dizem.
 
 > Organizado para quem um dia quiser ler. Ninguém aqui é dono da verdade.
 
 É um estudo em andamento, feito com IA. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 70 versículos no original e a tradução literal.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 70 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
 
 ## As perguntas
 
@@ -14,7 +14,7 @@
 
 **Um jeito de ver:** O Messias diz que quem acusa é Moisés. Em Apocalipse, o acusador é o diabo. Talvez haja uma mensagem aí.
 
-**Olhando o texto:** A ligação existe no grego: ho kategorôn, a mesma forma, está em João 5:45 e em Apocalipse 12:10. Mas é uma palavra comum, usada também para acusador humano em Atos 24:2. Mesma palavra não prova mesma pessoa.
+**Olhando o texto:** A ligação existe: a mesma expressão, “aquele que acusa”, está em João 5:45 e em Apocalipse 12:10. Mas é uma palavra comum, usada também para acusador humano em Atos 24:2. Mesma palavra não prova mesma pessoa.
 
 <sub>João 5:45, Apocalipse 12:9, Apocalipse 12:10, João 8:44</sub>
 
@@ -30,7 +30,7 @@
 
 **Um jeito de ver:** O Criador precisaria marcar a casa das pessoas? E quebraria o próprio mandamento, não matarás? Não parece fazer sentido.
 
-**Olhando o texto:** Êxodo 12:23 traz um destruidor ao lado de YHWH, o que dá força à pergunta. Só que YHWH é quem o barra, e o versículo 13 diz que o sinal é “para vocês”. O mandamento usa ratsach, assassinar; a noite usa hikkah, golpear.
+**Olhando o texto:** Êxodo 12:23 traz um destruidor ao lado de YHWH, o que dá força à pergunta. Só que YHWH é quem o barra, e o versículo 13 diz que o sinal é “para vocês”. O mandamento usa a palavra assassinar; a noite usa outra, golpear.
 
 <sub>Êxodo 12:7, Êxodo 12:12, Êxodo 12:13, Êxodo 12:23, Êxodo 12:29, Êxodo 20:13, Hebreus 11:28, 1 Coríntios 10:10</sub>
 
@@ -38,7 +38,7 @@
 
 **Um jeito de ver:** Talvez o Pai tenha mandado as tábuas, escritas com o dedo dele ou pelos anjos, e o diabo se enfureceu. Apocalipse diz que ele desceu à terra com fúria.
 
-**Olhando o texto:** Moisés despedaça as tábuas com thymós, a palavra da fúria do diábolos em Apocalipse 12:12. O texto dá outro motivo, o bezerro, e a queda ali vem depois de o filho subir ao trono (12:5). Em seguida, o Senhor refaz as tábuas com Moisés.
+**Olhando o texto:** Moisés despedaça as tábuas com fúria, a mesma palavra usada para o diábolos em Apocalipse 12:12. O texto dá outro motivo, o bezerro, e a queda ali vem depois de o filho subir ao trono (12:5). Em seguida, o Senhor refaz as tábuas com Moisés.
 
 <sub>Êxodo 32:16, Êxodo 32:19, Apocalipse 12:12, Êxodo 32:27, Êxodo 32:28, Êxodo 34:1</sub>
 
@@ -94,7 +94,7 @@
 
 **Um jeito de ver:** O Pai parece intervir sempre por misericórdia. Talvez ela seja o nosso sacrifício.
 
-**Olhando o texto:** Os textos dão apoio direto. A palavra em Oseias é chésed, misericórdia ou amor leal, e o Messias cita esse versículo duas vezes, em Mateus 9:13 e 12:7. Um cuidado: Oseias e Miqueias atribuem essa fala ao mesmo YHWH da Torá, não a outro.
+**Olhando o texto:** Os textos dão apoio direto. A palavra em Oseias quer dizer misericórdia ou amor leal, e o Messias cita esse versículo duas vezes, em Mateus 9:13 e 12:7. Um cuidado: Oseias e Miqueias atribuem essa fala ao mesmo YHWH da Torá, não a outro.
 
 <sub>Oseias 6:6, Miqueias 6:8, Mateus 9:13</sub>
 
@@ -146,12 +146,13 @@
 ## Transparência
 
 - A busca dos trechos, a tradução, a edição dos textos e a página são do Claude, que pode errar. Não houve revisão de especialista.
+- As idades na página são aproximadas e seguem a datação mais comum entre estudiosos. A cópia antiga é um manuscrito que contém o trecho; a tradução foi feita das edições listadas abaixo.
 - Os trechos foram escolhidos por causa da tese. Os grifos são da página.
 - O estudo discute textos e personagens, não os povos nem as religiões que os seguem.
 
 ## Sempre de graça
 
-Quem quiser usar, usa: pode copiar, mudar e compartilhar, sem pedir e sem dar crédito. Só não pode vender. Os textos em grego e hebraico seguem a licença de cada fonte:
+Quem quiser usar, usa: pode copiar, mudar e compartilhar, sem pedir e sem dar crédito. Só não pode vender. As edições usadas na tradução seguem a licença de cada uma:
 
 - Grego: [SBLGNT, edição MorphGNT](https://github.com/morphgnt/sblgnt)
 - Hebraico: [Códice de Leningrado, Open Scriptures](https://github.com/openscriptures/morphhb)
