@@ -6,7 +6,7 @@
 
 É um estudo em andamento, feito com IA. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 70 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 86 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
 
 ## As perguntas
 
@@ -82,6 +82,14 @@
 
 <sub>Êxodo 25:40, Hebreus 8:5, Mateus 24:22</sub>
 
+### Ele imita o Criador?
+
+**Um jeito de ver:** O adversário não cria nada, só imita o que é do Pai e estraga. Sabia que o Messias viria humilde, então veio antes, em carne, como Moisés, com sinais e fogo. É na imitação que ele é descoberto.
+
+**Olhando o texto:** Salomão diz que YHWH habita na nuvem escura, a mesma palavra da escuridão em que Moisés entrou. João diz que no Theós não há treva nenhuma. O contraste é real, mas a nuvem também pode ser um véu para a glória. E Paulo fala de sinais de mentira feitos por Satanás, sem dizer que Moisés fez isso. Que o diabo se fez carne em Moisés, nenhum versículo diz.
+
+<sub>1 Reis 8:12, Êxodo 20:21, 1 João 1:5, 2 Tessalonicenses 2:9</sub>
+
 ### O que diziam os profetas?
 
 **Um jeito de ver:** Isaías, Jeremias e alguns outros parecem profetas verdadeiros do Pai. O que eles pensavam dessas coisas de Moisés?
@@ -104,6 +112,14 @@
 
 <sub>2 Samuel 24:1, 1 Crônicas 21:1</sub>
 
+### E o Elias?
+
+**Um jeito de ver:** Uma viúva e o filho têm só um punhado de farinha, e Elias pede que ela faça primeiro o dele. O Messias deixaria o pão com os dois. E como Elias subiu ao céu, se ninguém subiu?
+
+**Olhando o texto:** O pedido está lá, com a ordem “primeiro para mim”. Mas ele promete que a farinha não vai acabar, e o texto diz que não acabou. João 3:13 bate de frente com a subida de Elias; uma leitura comum é que João fala de subir para revelar o que há no céu. O Messias repreende os discípulos que querem fogo do céu, como Elias fez em 2 Reis 1. Só que Elias também aparece em glória ao lado dele, em Lucas 9:30.
+
+<sub>1 Reis 17:12, 1 Reis 17:13, 1 Reis 17:16, 2 Reis 2:11, João 3:13, Lucas 9:54, Lucas 9:55</sub>
+
 ### O que o Messias diz de Moisés?
 
 **Um jeito de ver:** O Messias era humilde, não vivia de atacar ninguém. Talvez falasse de forma velada, para não ser pego. Quando diz que Moisés escreveu a respeito dele, podia estar dizendo que o próprio acusador escreveu.
@@ -118,6 +134,14 @@
 
 **Olhando o texto:** O problema moral é real e ficou de pé. Já "Moisés é o diabo" não fecha pelos textos: nenhum versículo diz isso, nem que o diabo escreveu a Torá.
 
+### O que importa é o amor
+
+**Um jeito de ver:** Todo mundo erra. O mais importante é o amor e seguir o que o Messias ensinou. Quem vive assim não precisa ter medo do que vem. O medo é o que o diabo quer.
+
+**Olhando o texto:** Aqui os textos falam quase com as mesmas palavras. O Messias dá o amor como mandamento e aponta para o Pai, que faz o sol nascer sobre maus e bons. Paulo diz que o amor cumpre a lei. E João diz que no amor não há medo.
+
+<sub>João 13:34, Mateus 5:45, Mateus 5:48, Romanos 13:10, 1 João 4:18</sub>
+
 ## Quem escreveu cada livro
 
 | Livro | Tradição | Estudiosos |
@@ -126,6 +150,7 @@
 | Números | Moisés | vários autores, ao longo de séculos |
 | Deuteronômio | Moisés | vários autores, ao longo de séculos |
 | 2 Samuel | Samuel, Natã e Gade | autores anônimos |
+| 1 e 2 Reis | Jeremias | autores anônimos |
 | 1 Crônicas | Esdras | autor anônimo, o “Cronista” |
 | Isaías | Isaías | Isaías e autores posteriores |
 | Jeremias | Jeremias, com o escriba Baruque | Jeremias, com edição posterior |
@@ -135,11 +160,13 @@
 | Lucas | Lucas, companheiro de Paulo | autor anônimo, o mesmo de Atos |
 | Atos | Lucas, companheiro de Paulo | autor anônimo, o mesmo de Lucas |
 | João | João, o apóstolo | autor anônimo, do círculo de João |
+| Romanos | Paulo | Paulo, com amplo acordo |
 | 1 Coríntios | Paulo | Paulo, com amplo acordo |
 | 2 Coríntios | Paulo | Paulo, com amplo acordo |
 | Gálatas | Paulo | Paulo, com amplo acordo |
 | 2 Tessalonicenses | Paulo | divididos entre Paulo e um seguidor |
 | Hebreus | Paulo, com dúvida desde cedo | autor desconhecido |
+| 1 João | João, o apóstolo | autor anônimo, do círculo de João |
 | Judas | Judas, irmão de Tiago | divididos |
 | Apocalipse | João, o apóstolo | um João que não se sabe quem é |
 
