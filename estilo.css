@@ -79,6 +79,9 @@ h3 small{display:block;margin-top:2px;font-size:16px;font-weight:400;color:var(-
 .quem{font:800 17px/1 var(--sans);color:var(--verde-texto);margin-right:2px}
 mark{background:var(--grifo);color:inherit;padding:0 3px;border-radius:3px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .s{margin-top:10px;font-size:16px;line-height:1.4;color:var(--suave);max-width:72ch}
+.nome{margin-top:20px;padding-top:28px;border-top:3px solid var(--verde-texto)}
+.nome h3{font-size:30px;padding:0}
+.nome p{margin-top:10px;font-size:19px;max-width:68ch}
 .volta{display:none}
 
 /* Rodapé */

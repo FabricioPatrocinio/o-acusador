@@ -6,25 +6,21 @@
 
 É um estudo em andamento, feito e revisado por [Fabrício Patrocínio](https://github.com/FabricioPatrocinio), com IA: [Claude Opus 5.6](https://claude.ai), da Anthropic. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 95 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 92 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
 
 ## As perguntas
 
-### Qual é o nome do Pai?
+### E os nomes?
 
-**Questionamento:** O Pai tem um nome, e quase ninguém sabe qual é. No lugar dele ficou “Deus”, que lembra Zeus, e o trono de Satanás fica em Pérgamo. Apocalipse diz que a besta blasfema o nome dele. Talvez trocar o nome já seja a blasfêmia.
+**Questionamento:** Apocalipse avisa que o nome seria blasfemado. E se isso já aconteceu com os dois nomes que todo mundo usa, Jesus Cristo e Deus?
 
-**Olhando o texto:** Na Bíblia hebraica o nome é YHWH, só com consoantes. Os judeus deixaram de dizer o nome em voz alta, e o som se perdeu. Yahweh é a reconstrução mais aceita. Jeová junta essas letras com as vogais de outra palavra, Adonai, “Senhor”. Por isso muitas Bíblias trazem “SENHOR”. “Deus”, em latim, e “Zeus”, em grego, vêm de uma raiz antiga em comum. Mas são palavras comuns, e o Novo Testamento usa outra, theós, que não vem dessa raiz. O nome YHWH é dado a Moisés em Êxodo 3. Se quem falava ali não fosse o Pai, como a tese pergunta, esse nome também ficaria em dúvida. O Messias diz que revelou o nome, mas nos evangelhos o chama de “Pai”. Que trocar o nome seja a blasfêmia, Apocalipse não diz.
+**Olhando o texto:** A besta tem nomes de blasfêmia e blasfema o nome de Deus. Apocalipse não diz quais são esses nomes. Embaixo está a história de cada um, para quem lê decidir.
 
-<sub>Êxodo 3:15, Mateus 6:9, João 17:6, Apocalipse 13:6</sub>
+**Jesus Cristo:** O nome hebraico é Yeshua. Em grego virou Iesous, em latim Iesus, e depois Jesus. “Cristo” quer dizer ungido, o mesmo que Messias. As duas palavras gregas já existiam antes de ele nascer. No ano 312, Constantino foi à guerra pelo poder em Roma. Conta-se que viu um sinal ligado a Cristo e mandou pintá-lo nos escudos. Houve muitas mortes na batalha, e o rival, Maxêncio, morreu afogado no rio Tibre. Em 325, Constantino reuniu os bispos em Niceia. Em 326, mandou matar o próprio filho, Crispo. A esposa, Fausta, morreu logo depois, segundo relatos antigos também por ordem dele.
 
-### E o nome do Messias?
+**Deus:** Na Bíblia hebraica o nome é YHWH, e o som dele se perdeu. “Deus” é uma palavra do latim, que vem da mesma raiz antiga de “Zeus”. A palavra grega do Novo Testamento, theós, não vem dessa raiz. Apocalipse põe o trono de Satanás em Pérgamo. Lá ficava um grande altar, de uns 2.200 anos atrás, que costuma ser ligado a Zeus. Muitos estudiosos acham que é dele que o texto fala. Hoje ele está em Berlim.
 
-**Questionamento:** O nome verdadeiro dele não era “Jesus Cristo”. Talvez esse seja um nome blasfemado, como Apocalipse avisa. E o sinal que Constantino mandou pintar nos escudos era mesmo do Messias, ou de outro, como Nero?
-
-**Olhando o texto:** O nome hebraico é Yeshua, ligado a salvar. Mateus 1:21 joga com isso: “porque ele salvará”. Em grego virou Iesous, em latim Iesus, e o J só se firmou por volta dos anos 1500 e 1600. É o mesmo nome passando de língua em língua. A forma grega já era usada uns 200 anos antes de ele nascer. “Cristo” quer dizer ungido, o mesmo que Messias. Também é mais antigo que Constantino, que veio uns 300 anos depois do Messias. Lactâncio conta um sonho, e Eusébio, uma cruz de luz no céu. O sinal mais ligado a ele junta as duas primeiras letras de Cristo em grego. Nenhum dos dois relatos fala de Nero. “Nero César”, em letras hebraicas, soma 666, e muitos estudiosos leem assim. “Iesus Christus”, em algarismos romanos, soma 112. Em João 5:43 o Messias fala de outro que viria em seu próprio nome, sem dizer quem. Apocalipse fala de nomes de blasfêmia na besta, mas nenhum versículo diz que o nome do Messias é um deles.
-
-<sub>Mateus 1:21, João 1:41, João 5:43, Apocalipse 13:1, Apocalipse 13:18</sub>
+<sub>Apocalipse 13:1, Apocalipse 13:6, Mateus 1:21, João 1:41, Êxodo 3:15, Apocalipse 2:13</sub>
 
 ### Quem acusa?
 
