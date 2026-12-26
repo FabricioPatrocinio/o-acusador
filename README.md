@@ -12,7 +12,7 @@
 
 ### Quem acusa?
 
-**Um jeito de ver:** O Messias diz que quem acusa é Moisés. Em Apocalipse, o acusador é o diabo. Talvez haja uma mensagem aí.
+**Questionamento:** O Messias diz que quem acusa é Moisés. Em Apocalipse, o acusador é o diabo. Talvez haja uma mensagem aí.
 
 **Olhando o texto:** A ligação existe: a mesma expressão, “aquele que acusa”, está em João 5:45 e em Apocalipse 12:10. Mas é uma palavra comum, usada também para acusador humano em Atos 24:2. Mesma palavra não prova mesma pessoa.
 
@@ -20,7 +20,7 @@
 
 ### Quem escreveu?
 
-**Um jeito de ver:** E se o diabo escreveu os primeiros livros? Ele teria contado um pouco da criação e as próprias histórias, misturando verdade com mentira.
+**Questionamento:** E se o diabo escreveu os primeiros livros? Ele teria contado um pouco da criação e as próprias histórias, misturando verdade com mentira.
 
 **Olhando o texto:** Atos e Gálatas põem anjos na entrega da lei, e Paulo chama as letras em pedra de ministério da morte. Nenhum deles diz que esses anjos eram do adversário, nem que ele escreveu a Torá.
 
@@ -28,7 +28,7 @@
 
 ### Por que marcar as casas?
 
-**Um jeito de ver:** O Criador precisaria marcar a casa das pessoas? E quebraria o próprio mandamento, não matarás? Não parece fazer sentido.
+**Questionamento:** O Criador precisaria marcar a casa das pessoas? E quebraria o próprio mandamento, não matarás? Não parece fazer sentido.
 
 **Olhando o texto:** Êxodo 12:23 traz um destruidor ao lado de YHWH, o que dá força à pergunta. Só que YHWH é quem o barra, e o versículo 13 diz que o sinal é “para vocês”. O mandamento usa a palavra assassinar; a noite usa outra, golpear.
 
@@ -36,7 +36,7 @@
 
 ### Por que quebrar as tábuas?
 
-**Um jeito de ver:** Talvez o Pai tenha mandado as tábuas, escritas com o dedo dele ou pelos anjos, e o diabo se enfureceu. Apocalipse diz que ele desceu à terra com fúria.
+**Questionamento:** Talvez o Pai tenha mandado as tábuas, escritas com o dedo dele ou pelos anjos, e o diabo se enfureceu. Apocalipse diz que ele desceu à terra com fúria.
 
 **Olhando o texto:** Moisés despedaça as tábuas com fúria, a mesma palavra usada para o diábolos em Apocalipse 12:12. O texto dá outro motivo, o bezerro, e a queda ali vem depois de o filho subir ao trono (12:5). Em seguida, o Senhor refaz as tábuas com Moisés.
 
@@ -44,7 +44,7 @@
 
 ### E os sinais?
 
-**Um jeito de ver:** Os sinais com fogo lembram um show para enfeitiçar o povo. Por fora, humilde. Por dentro, talvez um lobo em pele de cordeiro.
+**Questionamento:** Os sinais com fogo lembram um show para enfeitiçar o povo. Por fora, humilde. Por dentro, talvez um lobo em pele de cordeiro.
 
 **Olhando o texto:** Moisés é posto como theós diante do faraó e faz sinais com fogo, como a besta de Apocalipse 13. Mas quem o põe ali é o Senhor, e “manso” é a mesma palavra que o Messias usa para si.
 
@@ -52,7 +52,7 @@
 
 ### E as meninas?
 
-**Um jeito de ver:** Como o Pai quebraria os dez mandamentos, matando gente e tomando as meninas? É difícil ver o Pai nisso.
+**Questionamento:** Como o Pai quebraria os dez mandamentos, matando gente e tomando as meninas? É difícil ver o Pai nisso.
 
 **Olhando o texto:** Este é o ponto mais forte do estudo. Falta uma resposta moral satisfatória para Números 31. A ordem dos versículos 17 e 18 sai da boca de Moisés, mas a guerra é atribuída a YHWH. Isso abre um problema sério no texto, não prova quem é o autor.
 
@@ -60,7 +60,7 @@
 
 ### E o corpo de Moisés?
 
-**Um jeito de ver:** Talvez o diabo usasse Moisés e, depois da morte, tenha ficado com o corpo dele. E Miguel poderia ser o Messias.
+**Questionamento:** Talvez o diabo usasse Moisés e, depois da morte, tenha ficado com o corpo dele. E Miguel poderia ser o Messias.
 
 **Olhando o texto:** Judas 9 conta uma disputa pelo corpo, não um roubo, e ali Moisés e o diábolos são figuras separadas. Miguel como o Messias é uma interpretação que alguns grupos adotam; nenhum versículo diz isso.
 
@@ -68,7 +68,7 @@
 
 ### Quem quis o trono?
 
-**Um jeito de ver:** O trono de Satanás fica em Pérgamo, e pode ser o de Zeus. O maligno quis se assemelhar ao Pai e se sentar no templo, que seria o nosso corpo. Apocalipse parece contar essa história.
+**Questionamento:** O trono de Satanás fica em Pérgamo, e pode ser o de Zeus. O maligno quis se assemelhar ao Pai e se sentar no templo, que seria o nosso corpo. Apocalipse parece contar essa história.
 
 **Olhando o texto:** Pérgamo tinha mesmo um grande altar ligado a Zeus. O texto não diz qual é o trono; também se fala no culto ao imperador e no templo de Asclépio. Querer ser como o Altíssimo está em Isaías 14, dito ao rei da Babilônia (14:4) e aplicado ao diabo mais tarde. Paulo chama o corpo de templo em 1 Coríntios 6:19, mas em 2 Tessalonicenses ele não explica que templo é.
 
@@ -76,7 +76,7 @@
 
 ### Uma cópia do céu?
 
-**Um jeito de ver:** O maligno já esteve no céu e foi lançado à terra. Se queria copiar o Pai, talvez tenha usado como referência o que viu lá. E o tempo dele é curto: aqueles dias serão abreviados.
+**Questionamento:** O maligno já esteve no céu e foi lançado à terra. Se queria copiar o Pai, talvez tenha usado como referência o que viu lá. E o tempo dele é curto: aqueles dias serão abreviados.
 
 **Olhando o texto:** A ideia de cópia existe: Hebreus chama a tenda de Moisés de cópia e sombra das coisas celestiais. Mas, nos dois textos, quem mostra o modelo e manda fazer é o próprio Theós, não o adversário. O “pouco tempo” dele está em Apocalipse 12:12, e em Mateus os dias são abreviados para salvar os escolhidos.
 
@@ -84,7 +84,7 @@
 
 ### Ele imita o Criador?
 
-**Um jeito de ver:** O adversário não cria nada, só imita o que é do Pai e estraga. Sabia que o Messias viria humilde, então veio antes, em carne, como Moisés, com sinais e fogo. É na imitação que ele é descoberto.
+**Questionamento:** O adversário não cria nada, só imita o que é do Pai e estraga. Sabia que o Messias viria humilde, então veio antes, em carne, como Moisés, com sinais e fogo. É na imitação que ele é descoberto.
 
 **Olhando o texto:** Salomão diz que YHWH habita na nuvem escura, a mesma palavra da escuridão em que Moisés entrou. João diz que no Theós não há treva nenhuma. O contraste é real, mas a nuvem também pode ser um véu para a glória. E Paulo fala de sinais de mentira feitos por Satanás, sem dizer que Moisés fez isso. Que o diabo se fez carne em Moisés, nenhum versículo diz.
 
@@ -92,7 +92,7 @@
 
 ### O que diziam os profetas?
 
-**Um jeito de ver:** Isaías, Jeremias e alguns outros parecem profetas verdadeiros do Pai. O que eles pensavam dessas coisas de Moisés?
+**Questionamento:** Isaías, Jeremias e alguns outros parecem profetas verdadeiros do Pai. O que eles pensavam dessas coisas de Moisés?
 
 **Olhando o texto:** Há dos dois lados. Jeremias fala da pena mentirosa dos escribas e diz que YHWH não ordenou sacrifícios na saída do Egito. Mas também põe Moisés como intercessor ao lado de Samuel, e Isaías o lembra com respeito.
 
@@ -100,7 +100,7 @@
 
 ### Sacrifício ou misericórdia?
 
-**Um jeito de ver:** O Pai parece intervir sempre por misericórdia. Talvez ela seja o nosso sacrifício.
+**Questionamento:** O Pai parece intervir sempre por misericórdia. Talvez ela seja o nosso sacrifício.
 
 **Olhando o texto:** Os textos dão apoio direto. A palavra em Oseias quer dizer misericórdia ou amor leal, e o Messias cita esse versículo duas vezes, em Mateus 9:13 e 12:7. Um cuidado: Oseias e Miqueias atribuem essa fala ao mesmo YHWH da Torá, não a outro.
 
@@ -114,7 +114,7 @@
 
 ### E o Elias?
 
-**Um jeito de ver:** Uma viúva e o filho têm só um punhado de farinha, e Elias pede que ela faça primeiro o dele. O Messias deixaria o pão com os dois. E como Elias subiu ao céu, se ninguém subiu?
+**Questionamento:** Uma viúva e o filho têm só um punhado de farinha, e Elias pede que ela faça primeiro o dele. O Messias deixaria o pão com os dois. E como Elias subiu ao céu, se ninguém subiu?
 
 **Olhando o texto:** O pedido está lá, com a ordem “primeiro para mim”. Mas ele promete que a farinha não vai acabar, e o texto diz que não acabou. João 3:13 bate de frente com a subida de Elias; uma leitura comum é que João fala de subir para revelar o que há no céu. O Messias repreende os discípulos que querem fogo do céu, como Elias fez em 2 Reis 1. Só que Elias também aparece em glória ao lado dele, em Lucas 9:30.
 
@@ -122,7 +122,7 @@
 
 ### O que o Messias diz de Moisés?
 
-**Um jeito de ver:** O Messias era humilde, não vivia de atacar ninguém. Talvez falasse de forma velada, para não ser pego. Quando diz que Moisés escreveu a respeito dele, podia estar dizendo que o próprio acusador escreveu.
+**Questionamento:** O Messias era humilde, não vivia de atacar ninguém. Talvez falasse de forma velada, para não ser pego. Quando diz que Moisés escreveu a respeito dele, podia estar dizendo que o próprio acusador escreveu.
 
 **Olhando o texto:** Ele falava mesmo em parábolas, para quem tivesse ouvidos (Mateus 13:13). Mas aqui a frase completa pesa contra: “se vocês cressem em Moisés, creriam em mim”. Ele cobra que não creram em Moisés, não que creram demais. E em Lucas 9 Moisés aparece em glória ao lado dele.
 
@@ -130,13 +130,13 @@
 
 ### O que ficou
 
-**Um jeito de ver:** Faz sentido pensar que o Pai, o verdadeiro e único, não quebraria os próprios mandamentos.
+**Questionamento:** Faz sentido pensar que o Pai, o verdadeiro e único, não quebraria os próprios mandamentos.
 
 **Olhando o texto:** O problema moral é real e ficou de pé. Já "Moisés é o diabo" não fecha pelos textos: nenhum versículo diz isso, nem que o diabo escreveu a Torá.
 
 ### O que importa é o amor
 
-**Um jeito de ver:** Todo mundo erra. O mais importante é o amor e seguir o que o Messias ensinou. Quem vive assim não precisa ter medo do que vem. O medo é o que o diabo quer.
+**Questionamento:** Todo mundo erra. O mais importante é o amor e seguir o que o Messias ensinou. Quem vive assim não precisa ter medo do que vem. O medo é o que o diabo quer.
 
 **Olhando o texto:** Aqui os textos falam quase com as mesmas palavras. O Messias dá o amor como mandamento e aponta para o Pai, que faz o sol nascer sobre maus e bons. Paulo diz que o amor cumpre a lei. E João diz que no amor não há medo.
 
