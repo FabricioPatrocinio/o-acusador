@@ -6,7 +6,7 @@
 
 É um estudo em andamento, feito e revisado por [Fabrício Patrocínio](https://github.com/FabricioPatrocinio), com IA: [Claude Opus 5.6](https://claude.ai), da Anthropic. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 111 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 120 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
 
 ## As perguntas
 
@@ -160,11 +160,19 @@ Outra conta circula na internet: “IESVS CRISTI FILIVS DEI”, em algarismos ro
 
 ### E João Batista?
 
-**Questionamento:** O Messias diz que ninguém nascido de mulher foi maior que João Batista. E ele não matou ninguém, não fez show e mandava repartir. Compararam João a Elias, mas Elias matava gente. João fazia mesmo o que Elias fazia?
+**Questionamento:** O Messias diz que ninguém nascido de mulher foi maior que João Batista. E ele não matou ninguém, não fez show e mandava repartir. Compararam João a Elias, mas Elias matava gente. E João é que foi morto, por falar a verdade. João fazia mesmo o que Elias fazia?
 
-**Olhando o texto:** Não fazia. Nenhum texto conta João matando alguém ou chamando fogo do céu, e João 10:41 diz que ele não fez nenhum sinal. Elias degolou os profetas de Baal e fez descer fogo sobre os soldados. A diferença entre os dois está no texto. Mas quem liga João a Elias é o próprio Messias, em Mateus 11:14, como algo bom. Perguntado se era Elias, João responde: “Não sou”. Lucas 1:17 é a chave mais usada para juntar as duas falas: João vem “no espírito e poder de Elias”, sem ser ele. Que Elias fosse um falso profeta, nenhum versículo diz.
+**Olhando o texto:** Não fazia. Nenhum texto conta João matando alguém ou chamando fogo do céu, e João 10:41 diz que ele não fez nenhum sinal. Elias degolou os profetas de Baal e fez descer fogo sobre os soldados. João foi preso por dizer a Herodes que ele não podia ficar com a mulher do irmão, e foi decapitado na prisão. A diferença entre os dois está no texto. Mas quem liga João a Elias é o próprio Messias, em Mateus 11:14, como algo bom. Perguntado se era Elias, João responde: “Não sou”. Lucas 1:17 é a chave mais usada para juntar as duas falas: João vem “no espírito e poder de Elias”, sem ser ele. Que Elias fosse um falso profeta, nenhum versículo diz.
 
-<sub>Mateus 11:11, Lucas 3:11, João 10:41, 1 Reis 18:40, 2 Reis 1:10, João 1:21, Mateus 11:14, Lucas 1:17</sub>
+<sub>Mateus 11:11, Lucas 3:11, João 10:41, Mateus 14:4, Mateus 14:10, 1 Reis 18:40, 2 Reis 1:10, João 1:21, Mateus 11:14, Lucas 1:17</sub>
+
+### Quem são as duas testemunhas?
+
+**Questionamento:** Muita gente ainda espera as duas testemunhas. E se elas já vieram, e forem João Batista e o Messias? O fogo que sai da boca pode ser a palavra deles, que queimava como chama. E quem tem medo do fogo é o diabo.
+
+**Olhando o texto:** O fogo como palavra tem apoio. Em Jeremias, as palavras na boca do profeta viram fogo que consome o povo. João Batista fala de batismo com fogo, e em Atos o Espírito aparece em línguas como de fogo. E as duas testemunhas são mortas, como os dois foram. Mas o texto não dá o nome delas. Fechar o céu lembra Elias, e água em sangue lembra Moisés. É por isso que muita gente pensa nesses dois. E aqui eles pesam contra a tese, porque a voz as chama de “minhas testemunhas”, do lado de Deus. Apocalipse também foi escrito depois da morte de João e do Messias, e fala delas como algo por vir.
+
+<sub>Apocalipse 11:3, Apocalipse 11:5, Apocalipse 11:6, Apocalipse 11:7, Jeremias 5:14, Lucas 3:16, Atos 2:3</sub>
 
 ### O que o Messias diz de Moisés?
 
