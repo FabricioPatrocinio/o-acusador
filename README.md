@@ -4,7 +4,7 @@
 
 > Organizado para quem um dia quiser ler. Ninguém aqui é dono da verdade.
 
-É um estudo em andamento, feito e revisado por [Fabrício](https://github.com/FabricioPatrocinio), com IA: [Claude Opus 5.6](https://claude.ai), da Anthropic. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
+É um estudo em andamento, feito e revisado por [Fabrício Patrocínio](https://github.com/FabricioPatrocinio), com IA: [Claude Opus 5.6](https://claude.ai), da Anthropic. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
 **[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 86 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
 
@@ -181,7 +181,7 @@ Copie a pasta inteira para qualquer hospedagem de site. Não precisa instalar ne
 
 ## Transparência
 
-- A busca dos trechos, a tradução, a edição dos textos e a página são do Claude Opus 5.6, que pode errar. As ideias e a revisão são do Fabrício. Não houve revisão de especialista.
+- A busca dos trechos, a tradução, a edição dos textos e a página são do Claude Opus 5.6, que pode errar. As ideias e a revisão são do Fabrício Patrocínio. Não houve revisão de especialista.
 - As idades na página são aproximadas e seguem a datação mais comum entre estudiosos. A cópia antiga é um manuscrito que contém o trecho; a tradução foi feita das edições listadas abaixo.
 - Os trechos foram escolhidos por causa da tese. Os grifos são da página.
 - O estudo discute textos e personagens, não os povos nem as religiões que os seguem.
