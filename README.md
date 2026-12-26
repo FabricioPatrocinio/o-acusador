@@ -6,9 +6,17 @@
 
 É um estudo em andamento, feito e revisado por [Fabrício Patrocínio](https://github.com/FabricioPatrocinio), com IA: [Claude Opus 5.6](https://claude.ai), da Anthropic. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 86 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 89 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
 
 ## As perguntas
+
+### E os nomes?
+
+**Questionamento:** Deus e Jesus Cristo ficaram na página porque são os nomes que todo mundo conhece. Mas talvez sejam nomes blasfemados. Deus lembra Zeus, e o trono de Satanás fica em Pérgamo. E o sinal que Constantino mandou pintar nos escudos era mesmo do Messias, ou de outro, como Nero?
+
+**Olhando o texto:** “Deus”, em latim, e “Zeus”, em grego, vêm mesmo de uma raiz antiga em comum, ligada ao céu. Mas o Novo Testamento usa outra palavra, theós, que não vem dessa raiz. “Cristo” quer dizer ungido, o mesmo que Messias, e já estava na Bíblia em grego antes de Jesus nascer. Constantino veio uns 300 anos depois. Lactâncio conta um sonho, e Eusébio, uma cruz de luz no céu. O sinal mais ligado a ele junta as duas primeiras letras de Cristo em grego. Nenhum dos dois relatos fala de Nero. “Nero César”, em letras hebraicas, soma 666, e muitos estudiosos leem assim. “Iesus Christus”, em algarismos romanos, soma 112. Apocalipse fala de nomes de blasfêmia na besta, mas nenhum versículo diz que o nome do Messias é um deles.
+
+<sub>João 1:41, Apocalipse 13:1, Apocalipse 13:18</sub>
 
 ### Quem acusa?
 
@@ -46,7 +54,7 @@
 
 **Questionamento:** Os sinais com fogo lembram um show para enfeitiçar o povo. Por fora, humilde. Por dentro, talvez um lobo em pele de cordeiro.
 
-**Olhando o texto:** Moisés é posto como theós diante do faraó e faz sinais com fogo, como a besta de Apocalipse 13. Mas quem o põe ali é o Senhor, e “manso” é a mesma palavra que o Messias usa para si.
+**Olhando o texto:** Moisés é posto como deus diante do faraó e faz sinais com fogo, como a besta de Apocalipse 13. Mas quem o põe ali é o Senhor, e “manso” é a mesma palavra que o Messias usa para si.
 
 <sub>Êxodo 7:1, Êxodo 9:23, Apocalipse 13:13, Apocalipse 13:11, Mateus 7:15, Números 12:3, Mateus 11:29</sub>
 
@@ -78,7 +86,7 @@
 
 **Questionamento:** O maligno já esteve no céu e foi lançado à terra. Se queria copiar o Pai, talvez tenha usado como referência o que viu lá. E o tempo dele é curto: aqueles dias serão abreviados.
 
-**Olhando o texto:** A ideia de cópia existe: Hebreus chama a tenda de Moisés de cópia e sombra das coisas celestiais. Mas, nos dois textos, quem mostra o modelo e manda fazer é o próprio Theós, não o adversário. O “pouco tempo” dele está em Apocalipse 12:12, e em Mateus os dias são abreviados para salvar os escolhidos.
+**Olhando o texto:** A ideia de cópia existe: Hebreus chama a tenda de Moisés de cópia e sombra das coisas celestiais. Mas, nos dois textos, quem mostra o modelo e manda fazer é o próprio Deus, não o adversário. O “pouco tempo” dele está em Apocalipse 12:12, e em Mateus os dias são abreviados para salvar os escolhidos.
 
 <sub>Êxodo 25:40, Hebreus 8:5, Mateus 24:22</sub>
 
@@ -86,7 +94,7 @@
 
 **Questionamento:** O adversário não cria nada, só imita o que é do Pai e estraga. Sabia que o Messias viria humilde, então veio antes, em carne, como Moisés, com sinais e fogo. É na imitação que ele é descoberto.
 
-**Olhando o texto:** Salomão diz que YHWH habita na nuvem escura, a mesma palavra da escuridão em que Moisés entrou. João diz que no Theós não há treva nenhuma. O contraste é real, mas a nuvem também pode ser um véu para a glória. E Paulo fala de sinais de mentira feitos por Satanás, sem dizer que Moisés fez isso. Que o diabo se fez carne em Moisés, nenhum versículo diz.
+**Olhando o texto:** Salomão diz que YHWH habita na nuvem escura, a mesma palavra da escuridão em que Moisés entrou. João diz que no Deus não há treva nenhuma. O contraste é real, mas a nuvem também pode ser um véu para a glória. E Paulo fala de sinais de mentira feitos por Satanás, sem dizer que Moisés fez isso. Que o diabo se fez carne em Moisés, nenhum versículo diz.
 
 <sub>1 Reis 8:12, Êxodo 20:21, 1 João 1:5, 2 Tessalonicenses 2:9</sub>
 
