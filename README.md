@@ -6,7 +6,7 @@
 
 É um estudo em andamento, feito e revisado por [Fabrício Patrocínio](https://github.com/FabricioPatrocinio), com IA: [Claude Opus 5.6](https://claude.ai), da Anthropic. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 120 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 129 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
 
 ## As perguntas
 
@@ -94,6 +94,14 @@
 
 <sub>Apocalipse 2:12, Apocalipse 2:13, 2 Tessalonicenses 2:4, Isaías 14:13, Isaías 14:14, Apocalipse 13:4</sub>
 
+### Por que lugares altos?
+
+**Questionamento:** O diabo gosta de lugar alto e de trono, sempre acima das pessoas. Moisés recebe a lei no alto de um monte. E é num monte que fazem questão de contar que Moisés e Elias apareceram ao Messias. Será que não acrescentaram isso? Até hoje, em muitas igrejas, alguém fica num lugar acima dos outros.
+
+**Olhando o texto:** O diabo leva o Messias a um monte muito alto para oferecer os reinos do mundo. E o rei da Babilônia, em Isaías, quer subir e pôr o trono acima das estrelas. O Messias critica quem ama os primeiros lugares e diz que o maior é o que serve. E avisa que a adoração não depende de monte. Mas o monte sozinho não prova nada. O Messias também ensina num monte, em Mateus 5:1, e sobe para orar, em Lucas 6:12. Que a aparição de Moisés e Elias foi acrescentada, nenhum manuscrito mostra: ela está em Mateus, Marcos e Lucas. E ali a voz manda ouvir o Filho, não os outros dois.
+
+<sub>Mateus 4:8, Isaías 14:13, Êxodo 19:20, Mateus 17:3, Mateus 17:5, João 4:21, Mateus 23:6, Mateus 23:11</sub>
+
 ### Uma cópia do céu?
 
 **Questionamento:** O maligno já esteve no céu e foi lançado à terra. Se queria copiar o Pai, talvez tenha usado como referência o que viu lá. E o tempo dele é curto: aqueles dias serão abreviados.
@@ -168,11 +176,11 @@ Outra conta circula na internet: “IESVS CRISTI FILIVS DEI”, em algarismos ro
 
 ### Quem são as duas testemunhas?
 
-**Questionamento:** Muita gente ainda espera as duas testemunhas. E se elas já vieram, e forem João Batista e o Messias? O fogo que sai da boca pode ser a palavra deles, que queimava como chama. E quem tem medo do fogo é o diabo.
+**Questionamento:** Muita gente ainda espera as duas testemunhas e um grande milagre. Mas o último sinal prometido foi o de Jonas. E se Apocalipse fala do passado, e as duas testemunhas já vieram: João Batista e o Messias? O fogo que sai da boca pode ser a palavra deles, que queimava como chama. E quem tem medo do fogo é o diabo.
 
-**Olhando o texto:** O fogo como palavra tem apoio. Em Jeremias, as palavras na boca do profeta viram fogo que consome o povo. João Batista fala de batismo com fogo, e em Atos o Espírito aparece em línguas como de fogo. E as duas testemunhas são mortas, como os dois foram. Mas o texto não dá o nome delas. Fechar o céu lembra Elias, e água em sangue lembra Moisés. É por isso que muita gente pensa nesses dois. E aqui eles pesam contra a tese, porque a voz as chama de “minhas testemunhas”, do lado de Deus. Apocalipse também foi escrito depois da morte de João e do Messias, e fala delas como algo por vir.
+**Olhando o texto:** O fogo como palavra tem apoio. Em Jeremias, as palavras na boca do profeta viram fogo que consome o povo. João Batista fala de batismo com fogo, e em Atos o Espírito aparece em línguas como de fogo. E as duas testemunhas são mortas, como os dois foram. Sobre o sinal de Jonas, o próprio Messias explica em Mateus 12:40: são os três dias e três noites dele no coração da terra. Mas o texto não dá o nome delas. Fechar o céu lembra Elias, e água em sangue lembra Moisés. Por isso muita gente acha que são esses dois, e não João Batista e o Messias. Apocalipse foi escrito depois da morte de João e do Messias e, no começo, fala das testemunhas como algo por vir. Mas há estudiosos que leem boa parte do livro como coisa que já aconteceu.
 
-<sub>Apocalipse 11:3, Apocalipse 11:5, Apocalipse 11:6, Apocalipse 11:7, Jeremias 5:14, Lucas 3:16, Atos 2:3</sub>
+<sub>Apocalipse 11:3, Apocalipse 11:5, Apocalipse 11:6, Apocalipse 11:7, Mateus 12:39, Jeremias 5:14, Lucas 3:16, Atos 2:3</sub>
 
 ### O que o Messias diz de Moisés?
 
