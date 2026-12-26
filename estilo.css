@@ -82,6 +82,15 @@ mark{background:var(--grifo);color:inherit;padding:0 3px;border-radius:3px;box-d
 .nome{margin-top:20px;padding-top:28px;border-top:3px solid var(--verde-texto)}
 .nome h3{font-size:30px;padding:0}
 .nome p{margin-top:10px;font-size:19px;max-width:68ch}
+/* Soma das letras */
+.soma{margin:18px 0;display:grid;gap:10px}
+.soma>div{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.soma b{width:64px;font-weight:800}
+.soma span{width:52px;padding:6px 0;text-align:center;border-radius:8px;background:var(--grifo);font-weight:800;font-size:20px;line-height:1.15}
+.soma i{display:block;font-style:normal;font-weight:400;font-size:16px}
+.soma em{font-style:normal;margin-left:8px}
+.soma em::before{content:"= "}
+.nome .soma p{margin:0;font-size:24px}
 .volta{display:none}
 
 /* Rodapé */

@@ -6,7 +6,7 @@
 
 É um estudo em andamento, feito e revisado por [Fabrício Patrocínio](https://github.com/FabricioPatrocinio), com IA: [Claude Opus 5.6](https://claude.ai), da Anthropic. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 99 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 103 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
 
 ## As perguntas
 
@@ -26,7 +26,7 @@
 
 **Jesus Cristo:** O nome hebraico é Yeshua. Em grego virou Iesous, em latim Iesus, e depois Jesus. “Cristo” quer dizer ungido, o mesmo que Messias. As duas palavras gregas já existiam antes de ele nascer. No ano 312, Constantino foi à guerra pelo poder em Roma. Conta-se que viu um sinal ligado a Cristo e mandou pintá-lo nos escudos. Houve muitas mortes na batalha, e o rival, Maxêncio, morreu afogado no rio Tibre. Em 325, Constantino reuniu os bispos em Niceia. Em 326, mandou matar o próprio filho, Crispo. A esposa, Fausta, morreu logo depois, segundo relatos antigos também por ordem dele.
 
-**Deus:** Na Bíblia hebraica o nome é YHWH, e o som dele se perdeu. “Deus” é uma palavra do latim, que vem da mesma raiz antiga de “Zeus”. A palavra grega do Novo Testamento, theós, não vem dessa raiz. Apocalipse põe o trono de Satanás em Pérgamo. Lá ficava um grande altar, de uns 2.200 anos atrás, que costuma ser ligado a Zeus. Muitos estudiosos acham que é dele que o texto fala. Hoje ele está em Berlim.
+**Deus:** Na Bíblia hebraica o nome é YHWH, e o som dele se perdeu. “Deus” é uma palavra do latim, que vem da mesma raiz antiga de “Zeus”. A palavra grega do Novo Testamento, theós, não vem dessa raiz. Apocalipse põe o trono de Satanás em Pérgamo. Lá ficava um grande altar, de uns 2.200 anos atrás, que costuma ser ligado a Zeus. Vários estudiosos acham que é dele que o texto fala, mas não há certeza. Hoje ele está em Berlim.
 
 <sub>Apocalipse 13:1, Apocalipse 13:6, Mateus 1:21, João 1:41, Êxodo 3:15, Apocalipse 2:13</sub>
 
@@ -90,7 +90,7 @@
 
 **Questionamento:** O trono de Satanás fica em Pérgamo, e pode ser o de Zeus. O maligno quis se assemelhar ao Pai e se sentar no templo, que seria o nosso corpo. Apocalipse parece contar essa história.
 
-**Olhando o texto:** Pérgamo tinha mesmo um grande altar ligado a Zeus. O texto não diz qual é o trono; também se fala no culto ao imperador e no templo de Asclépio. Querer ser como o Altíssimo está em Isaías 14, dito ao rei da Babilônia (14:4) e aplicado ao diabo mais tarde. Paulo chama o corpo de templo em 1 Coríntios 6:19, mas em 2 Tessalonicenses ele não explica que templo é.
+**Olhando o texto:** Pérgamo tinha mesmo um grande altar, que costuma ser ligado a Zeus. O texto não diz qual é o trono; também se fala no culto ao imperador e no templo de Asclépio. Querer ser como o Altíssimo está em Isaías 14, dito ao rei da Babilônia (14:4) e aplicado ao diabo mais tarde. Paulo chama o corpo de templo em 1 Coríntios 6:19, mas em 2 Tessalonicenses ele não explica que templo é.
 
 <sub>Apocalipse 2:12, Apocalipse 2:13, 2 Tessalonicenses 2:4, Isaías 14:13, Isaías 14:14, Apocalipse 13:4</sub>
 
@@ -106,9 +106,27 @@
 
 **Questionamento:** O adversário não cria nada, só imita o que é do Pai e estraga. Sabia que o Messias viria humilde, então veio antes, em carne, como Moisés, com sinais e fogo. É na imitação que ele é descoberto.
 
-**Olhando o texto:** Salomão diz que YHWH habita na nuvem escura, a mesma palavra da escuridão em que Moisés entrou. João diz que no Deus não há treva nenhuma. O contraste é real, mas a nuvem também pode ser um véu para a glória. E Paulo fala de sinais de mentira feitos por Satanás, sem dizer que Moisés fez isso. Que o diabo se fez carne em Moisés, nenhum versículo diz.
+**Olhando o texto:** Salomão diz que YHWH habita na nuvem escura, a mesma palavra da escuridão em que Moisés entrou. João diz que em Deus não há treva nenhuma. O contraste é real, mas a nuvem também pode ser um véu para a glória. E Paulo fala de sinais de mentira feitos por Satanás, sem dizer que Moisés fez isso. Que o diabo se fez carne em Moisés, nenhum versículo diz.
 
 <sub>1 Reis 8:12, Êxodo 20:21, 1 João 1:5, 2 Tessalonicenses 2:9</sub>
+
+### E os grandes heróis?
+
+**Questionamento:** Os anjos caídos sempre se fizeram de grandes heróis, gente enorme na Terra. Nero pode ter sido um deles, e Apocalipse já o acusava.
+
+**Olhando o texto:** Gênesis chama de valentes, homens de renome, os filhos que os “filhos de Elohim” tiveram com as filhas do homem. Muitos leem esses “filhos de Elohim” como anjos; outros, como homens. A mesma palavra, valentes, é usada para os homens de Davi, mas é uma palavra comum para guerreiro forte e não prova parentesco. Os oitocentos mortos de 2 Samuel viram trezentos em 1 Crônicas 11:11. Que Nero fosse um anjo caído, nenhum texto diz.
+
+**Nero:** Foi imperador de Roma do ano 54 ao 68. O povo gostava dos jogos e shows que ele dava, e houve quem o chamasse de “novo Apolo”. Também mandou matar a própria mãe e, depois do incêndio de Roma, perseguiu os cristãos. Quando morreu, muita gente acreditou que ele ia voltar. “Nero César”, escrito em letras hebraicas, soma 666. Em hebraico, cada letra vale um número:
+
+| N | R | V | N | Q | S | R | Total |
+|---|---|---|---|---|---|---|---|
+| 50 | 200 | 6 | 50 | 100 | 60 | 200 | 666 |
+
+Sem o N do final, como em latim, a soma é 616, e um dos papiros mais antigos de Apocalipse traz mesmo 616. Por isso muitos estudiosos acham que o número aponta para Nero. A conta está certa. Que Apocalipse fale dele é a leitura mais aceita, mas o texto não diz o nome.
+
+Outra conta circula na internet: “IESVS CRISTI FILIVS DEI”, em algarismos romanos, também soma 666. Mas a frase está errada em latim. Na forma certa, “IESVS CHRISTVS FILIVS DEI”, dá 670. Não encontramos essa frase em nenhum texto antigo. E, mudando a língua e a grafia, muitos nomes chegam a 666.
+
+<sub>Gênesis 6:4, 2 Samuel 23:8, Apocalipse 13:3, Apocalipse 13:18</sub>
 
 ### O que diziam os profetas?
 
@@ -166,10 +184,11 @@
 
 | Livro | Tradição | Estudiosos |
 |---|---|---|
+| Gênesis | Moisés | vários autores, ao longo de séculos |
 | Êxodo | Moisés | vários autores, ao longo de séculos |
 | Números | Moisés | vários autores, ao longo de séculos |
-| Deuteronômio | Moisés | vários autores, ao longo de séculos |
-| 2 Samuel | Samuel, Natã e Gade | autores anônimos |
+| Deuteronômio | Moisés; o fim, com a morte dele, Josué | vários autores, ao longo de séculos |
+| 2 Samuel | Natã e Gade, porque Samuel já tinha morrido | autores anônimos |
 | 1 e 2 Reis | Jeremias | autores anônimos |
 | 1 Crônicas | Esdras | autor anônimo, o “Cronista” |
 | Isaías | Isaías | Isaías e autores posteriores |
