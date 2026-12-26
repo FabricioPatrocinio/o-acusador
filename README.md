@@ -6,9 +6,17 @@
 
 É um estudo em andamento, feito e revisado por [Fabrício Patrocínio](https://github.com/FabricioPatrocinio), com IA: [Claude Opus 5.6](https://claude.ai), da Anthropic. É uma tese, não um fato: nenhum versículo diz que Moisés é o diabo.
 
-**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 92 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
+**[Ler a página](https://fabriciopatrocinio.github.io/o-acusador/)**, com os 99 versículos em tradução literal, a idade de cada escrito e onde está uma cópia antiga.
 
 ## As perguntas
+
+### O que o Messias ensinava?
+
+**Questionamento:** Antes de qualquer pergunta difícil, a mensagem dele. O mais importante é o amor. Ele não ficava acusando ninguém. Lavou os pés dos discípulos e mandou orar em segredo, sem show.
+
+**Olhando o texto:** Ele resume tudo em dois mandamentos: amar a Deus e amar o próximo. E vai além, até o inimigo. Mas também foi duro com os líderes, em Mateus 23, e falou de juízo. E os dois mandamentos ele tira da própria lei de Moisés, de Deuteronômio 6:5 e Levítico 19:18.
+
+<sub>Mateus 22:37, Mateus 22:39, Mateus 5:44, Mateus 7:12, Lucas 6:37, João 13:14, Mateus 6:6</sub>
 
 ### E os nomes?
 
